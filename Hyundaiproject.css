@@ -1,0 +1,376 @@
+body {
+    font-size: 20px;
+    background-image: url("background.jpg");
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+#outercontainer {
+    background-color: azure;
+    width: 1300px;
+    margin: auto;
+    border-radius: 20px;
+    margin-left: 120px;
+    margin-right: 0px;
+    float: left;
+}
+
+#leftouter {
+    width: 10%;
+    background-color: aliceblue;
+    float: left;
+}
+
+#middleouter {
+    width: 80%;
+    background-color: rgb(189, 236, 238);
+    float: left;
+}
+
+#rightouter {
+    width: 10%;
+    background-color: rgb(189, 236, 238);
+    float: left;
+
+}
+
+.hdAndLogo {
+    width: 100%;
+    height: 200px;
+}
+
+#header {
+    width: 85%;
+    height: 200px;
+    float: left;
+    background-image: url("hyudai_header.jpg");
+    background-size: cover;
+}
+
+#logo {
+    background-color: bisque;
+    width: 15%;
+    height: 200px;
+    float: left;
+    background-image: url("logo.jpg");
+}
+
+.marq {
+    background-image: url(sharuk.jpg);
+    background-size: cover;
+    padding: 0px;
+    padding-right: 0px;
+    padding-bottom: 0px;
+    align-items: center;
+}
+
+.img1 {
+
+    max-height: 110px;
+}
+
+
+.nav {
+    background-color: rgb(60, 2, 108);
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding-right: 0px;
+    padding-top: 0px;
+
+}
+
+.nav a {
+    color: rgb(13, 3, 111);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 2px 12px 2px 12px;
+    box-shadow: 2px 2px 5px 2px rgb(243, 189, 72);
+    background-color: rgb(172, 241, 61);
+    width: max-content;
+    border: 1px dotted green;
+    float: right;
+    margin-left: 40px;
+}
+
+.nav input {
+    float: left;
+    width: 300px;
+    height: 30px;
+    float: right;
+    margin-left: 160px;
+}
+
+.nav img {
+    margin-left: 15px;
+    height: 28px;
+    width: 28px;
+}
+
+#container {
+    width: 100%;
+    height: 800px;
+    background-image: url("background.jpg");
+}
+
+.leftcontent {
+    height: 720px;
+    width: 18%;
+    background-color: rgb(13, 2, 109);
+    float: left;
+
+}
+
+.leftcontent ul {
+    list-style-type: none;
+    margin-top: 50px;
+    margin-left: 20px;
+
+}
+
+.leftcontent ul li a {
+    line-height: 60px;
+    color: aliceblue;
+
+}
+
+.leftcontent ul li :hover {
+    background-color: rgb(250, 252, 254);
+    cursor: pointer;
+    border: 1px dashed rgb(3, 107, 74);
+    color: orange;
+
+}
+
+#pagecontent {
+    height: 3000px;
+    width: 80%;
+    float: left;
+    margin-bottom: 0px;
+}
+
+.pgcontentlt {
+    height: 300px;
+    width: 25%;
+    background-image: url("assistance.jpg");
+    float: left;
+    background-size: cover;
+}
+
+.pgcontentmid {
+    height: 300px;
+    width: 28%;
+    float: left;
+}
+
+.video {
+    border-color: blue;
+}
+
+.pgcontentrt {
+    height: 300px;
+    width: 25%;
+
+    float: left;
+    background-size: cover;
+    margin-right: 0px;
+    margin-left: 0px;
+    padding-right: 0px;
+}
+
+.pgcontentbtm {
+    height: 350px;
+    width: 66.9%;
+    float: left;
+    background-size: cover;
+}
+
+.slideshow {
+    position: relative;
+    width: 872px;
+    height: 420px;
+    overflow: hidden;
+    padding-right: 0px;
+
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    animation: slideshow 63s infinite;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    /* keeps images neat */
+}
+
+/* delay each slide so they appear one after another */
+.s1 {
+    animation-delay: 0s;
+}
+
+.s2 {
+    animation-delay: 8s;
+}
+
+.s3 {
+    animation-delay: 14s;
+}
+
+.s4 {
+    animation-delay: 21s;
+}
+
+.s5 {
+    animation-delay: 28s;
+}
+
+.s6 {
+    animation-delay: 35s;
+}
+
+.s7 {
+    animation-delay: 42s;
+}
+
+.s8 {
+    animation-delay: 49s;
+}
+
+.s9 {
+    animation-delay: 56s;
+}
+
+.s10 {
+    animation-delay: 63s;
+}
+
+@keyframes slideshow {
+
+    0%,
+    10% {
+        opacity: 0;
+    }
+
+    20%,
+    30% {
+        opacity: 1;
+    }
+
+    40%,
+    50% {
+        opacity: 0;
+    }
+
+    60%,
+    70% {
+        opacity: 1;
+    }
+
+    80%,
+    90% {
+        opacity: 0;
+    }
+
+    100%,
+    110% {
+        opacity: 1;
+    }
+
+    120%,
+    130% {
+        opacity: 0;
+    }
+
+    140%,
+    150% {
+        opacity: 1;
+    }
+
+    160%,
+    170% {
+        opacity: 0;
+    }
+
+    180%,
+    190% {
+        opacity: 1;
+    }
+
+}
+
+
+.pgcontentbtmrt {
+    height: 420px;
+    width: 15%;
+    float: left;
+    background-color: rgb(40, 79, 237);
+}
+
+.pgdata {
+    height: 625px;
+    width: 100%;
+    float: left;
+    background-image: url("data.jpg");
+    background-size: cover;
+}
+
+.footer {
+    height: 230px;
+    width: 100%;
+    background-image: url("sharuk.jpg");
+    background-size: cover;
+    clear: left;
+    margin-top: 0px;
+    align-items: right;
+}
+
+.ftlogo {
+    width: 60px;
+    height: 60px;
+    float: right;
+    text-align: right;
+    margin-right: 50px;
+    margin-top: 20px;
+}
+
+
+.ftp {
+
+    font-size: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    justify-content: none;
+    align-items: left;
+    text-align: right;
+    padding-top: 90px;
+    margin-right: 50px;
+    color: white;
+
+}
+
+.icons {
+    width: 2px;
+    height: 10px;
+    float: right;
+    text-align: right;
+    margin-right: 200px;
+    margin-top: 3px;
+
+}
+
+.ifr {
+    float: left;
+}
